@@ -85,7 +85,7 @@ This repository documents two end-to-end **SAP Logistics (MM/SD)** functional ca
 | **ID** | **Test Description** | **Test Description** | **Expected Result** | **Status**
 |--|--|--|--|--|
 | **TC-01** | PO Creation & GR (`101`) |  Active material & vendor | Stock `+50` un.; `BSX/WRX` posted at PO value | `Pass`
-| **TC-02** | Invoice Verification w/ Variance | PO `40 €`, Invoice `48 €` | Invoice posted with automatic payment block (`R`) | Pass
+| **TC-02** | Invoice Verification w/ Variance | PO `40 €`, Invoice `48 €` | Invoice posted with automatic payment block (`R`) | `Pass`
 | **TC-03** | SO ATP Check (Short Stock) | Request `60` un. with `40` available | System confirms `40` un. (partial/rescheduled) | `Pass`
 | **TC-04** | Full SD Cycle to FI | Stock `>= 10`; `PR00`/`MWST` active | PGI reduces stock & posts COGS; Billing posts revenue | `Pass`
 
@@ -154,10 +154,10 @@ This repository documents two end-to-end **SAP Logistics (MM/SD)** functional ca
 
 | **ID** | **Test Description** |  **Pre-condition** | **Expected Result** | **Status**
 |--|--|--|--|--|
-| **TC-01** | Component Transfer (`541`) | Active BOM; stock in `2010/0001` | Stock moved to subcontractor special stock | Pass
-| **TC-02** | Subcontracting GR (`101` + `543`) | PO Cat. `L` & `541` completed | `+30` kits in `0001`; components consumed | Pass
-| **TC-03** | MIRO Service Fee Only | GR posted | Invoice posted for fee only (no double-counting) | Pass
-| **TC-04** | Return to `Q001` + Credit Memo | Prior customer invoice exists | Stock in `Q001` (non-ATP); Credit Memo VAT valid | Pass
+| **TC-01** | Component Transfer (`541`) | Active BOM; stock in `2010/0001` | Stock moved to subcontractor special stock | `Pass`
+| **TC-02** | Subcontracting GR (`101` + `543`) | PO Cat. `L` & `541` completed | `+30` kits in `0001`; components consumed | `Pass`
+| **TC-03** | MIRO Service Fee Only | GR posted | Invoice posted for fee only (no double-counting) | `Pass`
+| **TC-04** | Return to `Q001` + Credit Memo | Prior customer invoice exists | Stock in `Q001` (non-ATP); Credit Memo VAT valid | `Pass`
 
 ## Tools & Concepts Demonstrated
 
