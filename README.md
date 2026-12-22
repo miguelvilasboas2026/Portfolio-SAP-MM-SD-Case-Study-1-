@@ -1,4 +1,4 @@
-# Portfolio-SAP-MM-SD-Case-Studies-
+# Portfolio-SAP-MM-SD-Case-Study-1-
 Portfolio (SAP MM/SD Case Studies)
 
 # SAP MM / SD Functional Case Studies (S/4HANA Model)
